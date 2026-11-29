@@ -1,0 +1,29 @@
+{
+  "Name": "Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Xusheng Fang",
+    "Shane O'Mara"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/24202317",
+      "DOI": "doi:10.5281/zenodo.24202317"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.64898/2026.11.17.767060"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework fNIRS intake (claude-fnirs-intake)",
+      "Description": "Format conversion to BIDS-NIRS; signal values unchanged; identifying metadata removed (see README)."
+    }
+  ],
+  "EthicsApprovals": [
+    "The study involving human participants was reviewed and approved by the Research Ethics Committee of the School of Psychology at Trinity College Dublin (REAMs No. 5291; approval letter dated 19 January 2026). The study was conducted in accordance with applicable institutional and national ethical requirements. All participants provided written informed consent prior to participation."
+  ]
+}

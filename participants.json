@@ -1,0 +1,14 @@
+{
+  "device_serial": {
+    "Description": "Number in the upstream file name; the record says two Artinis Brite systems were used, so this is read as the device; not otherwise documented"
+  },
+  "dyad": {
+    "Description": "Dyad identifier from the upstream file name"
+  },
+  "group": {
+    "Description": "Pair type from the upstream folder/file name"
+  },
+  "order_code": {
+    "Description": "Last number in the upstream file name (1-6); the record says conditions were counterbalanced; the mapping of codes to orders is not given"
+  }
+}
