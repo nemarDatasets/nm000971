@@ -1,6 +1,6 @@
 {
     "TaskName": "coviewing",
-    "Manufacturer": "SNIRF",
+    "Manufacturer": "Artinis",
     "PowerLineFrequency": "n/a",
     "SamplingFrequency": 25.000125885009766,
     "SoftwareFilters": "n/a",
@@ -14,5 +14,6 @@
     "TriggerChannelCount": 0,
     "NIRSChannelCount": 48,
     "NIRSSourceOptodeCount": 10,
-    "NIRSDetectorOptodeCount": 8
+    "NIRSDetectorOptodeCount": 8,
+    "ManufacturersModelName": "Brite"
 }

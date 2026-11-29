@@ -1,2 +1,5 @@
+1.0.1 2026-11-29
+  - Removed default optodes.tsv/coordsystem.json (CapTrak was not stated by the source; positions stay in the SNIRF files); Manufacturer set to Artinis (Brite) as stated in the Zenodo record.
+
 1.0.0 2026-11-28
   - Initial BIDS-NIRS conversion from the upstream release (format conversion only; see README).
