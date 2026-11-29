@@ -1,0 +1,90 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Xusheng Fang": {
+      "orcid": "0009-0009-9241-3315",
+      "affiliations": [
+        {
+          "name": "Trinity College Dublin",
+          "identifier": "https://ror.org/02tyrky19",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Shane O'Mara": {
+      "orcid": "0000-0001-8087-8531",
+      "affiliations": [
+        {
+          "name": "Trinity College Dublin School of Psychology"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24202317",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.64898/2026.11.17.767060",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000971",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000971",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.64 GB (93 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A functional near-infrared spectroscopy (fNIRS) hyperscanning dataset of frontal cortical hemodynamic responses recorded from 92 female participants in 46 dyads during naturalistic co-viewing of movies. It supports analysis of frontal activation and inter-brain synchrony across different movie types. The data are converted to BIDS-NIRS with signal arrays, wavelengths and optode positions unchanged from the source.",
+  "methods_description": "Dyads of participants co-viewed movies while frontal cortical hemodynamics were recorded with fNIRS. Recordings are stored as SNIRF files, with optode positions kept inside each file. Identifying metadata such as measurement date and time were removed during conversion.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "inter-brain synchrony"
+    },
+    {
+      "term": "naturalistic stimuli"
+    },
+    {
+      "term": "frontal cortex"
+    },
+    {
+      "term": "co-viewing"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "afcf60f6fb35bc43c0dd53fcfdb70696f1cea32ad55142ce10e79a3c9a6a3109"
+}
