@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of frontal cortical hemodynamic responses from 92 female participants in 46 dyads during naturalistic co-viewing of movies. It supports analysis of inter-brain synchrony between co-viewing partners and is provided in BIDS-NIRS format with SNIRF files. Signal arrays and optode positions are unchanged from the source Zenodo deposit.",
-  "methods_description": "Dyads of participants co-viewed movies while frontal cortical hemodynamics were recorded with fNIRS. Data were converted to BIDS-NIRS from the source SNIRF files, with signal values, time vectors, wavelengths and optode positions unchanged and identifying metadata removed. Written informed consent was obtained and ethics approval was granted by Trinity College Dublin.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 92 female participants in 46 dyads, collected during naturalistic co-viewing of video stimuli. It supports analysis of frontal cortical hemodynamic responses and inter-brain synchrony during shared exposure to naturalistic stimuli. The data are a signal-identical BIDS-NIRS conversion of the original Zenodo release.",
+  "methods_description": "Frontal cortical hemodynamics were recorded with an Artinis Brite fNIRS device at about 25 Hz from pairs of participants during a co-viewing task. Data are stored as SNIRF files, with optode positions kept inside the files and identifying metadata removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,10 +40,10 @@
       "term": "naturalistic stimuli"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "frontal cortex"
     },
     {
-      "term": "hemodynamics"
+      "term": "co-viewing"
     }
   ],
   "related_identifiers": [
@@ -81,5 +81,5 @@
     ".snirf",
     ".tsv"
   ],
-  "source_hash": "d7035f5877fd31182788c1d2a8075c7db84e0be4fdab1f626f39067b9304fa6f"
+  "source_hash": "6f90d495e3da749c92fec34fcb570ed3d8954c15741b249f67e436f60d6ab5ce"
 }
