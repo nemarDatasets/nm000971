@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of frontal cortical hemodynamic responses from 92 female participants in 46 dyads during naturalistic co-viewing of video stimuli. It supports analysis of inter-brain synchrony during shared exposure to naturalistic stimuli. Data were recorded with an Artinis Brite device and converted to BIDS-NIRS with signal values unchanged.",
-  "methods_description": "Dyads of participants co-viewed naturalistic stimuli while frontal cortical hemodynamics were recorded with an Artinis Brite fNIRS system at about 25 Hz. Data are stored as SNIRF files, with optode positions kept inside each file and identifying metadata removed.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of frontal cortical hemodynamic responses from 92 female participants in 46 dyads during naturalistic co-viewing of video stimuli. It supports analyses of prefrontal activity and inter-brain synchrony during shared exposure to differing naturalistic stimuli. Data are provided as a signal-identical BIDS-NIRS conversion of the original Zenodo release.",
+  "methods_description": "Recordings were acquired with an Artinis Brite fNIRS device at a sampling rate of about 25 Hz during a co-viewing task. Data were converted to BIDS-NIRS with signal arrays, wavelengths and optode positions unchanged, and identifying metadata removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,7 +43,7 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "hemodynamic responses"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -81,5 +81,5 @@
     ".snirf",
     ".tsv"
   ],
-  "source_hash": "638a46add996fb5e25653989eb09dc1a933a575d94fec4fc9997ed77e1787b74"
+  "source_hash": "a6d7585e2a4541b879569d2e0784a3aca88127e9966e626fc8827ff76a8e80f4"
 }
