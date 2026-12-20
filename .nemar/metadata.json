@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of frontal cortical hemodynamic responses from 92 female participants in 46 dyads during naturalistic co-viewing of video stimuli. It supports analyses of prefrontal activity and inter-brain synchrony during shared exposure to differing naturalistic stimuli. Data are provided as a signal-identical BIDS-NIRS conversion of the original Zenodo release.",
-  "methods_description": "Recordings were acquired with an Artinis Brite fNIRS device at a sampling rate of about 25 Hz during a co-viewing task. Data were converted to BIDS-NIRS with signal arrays, wavelengths and optode positions unchanged, and identifying metadata removed.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of frontal cortical hemodynamic responses from 92 female participants in 46 dyads during shared, naturalistic co-viewing of differing stimuli. The data were recorded with an Artinis Brite device (48 channels, about 25 Hz) and support analyses of inter-brain synchrony. This is a signal-identical BIDS-NIRS conversion of the original Zenodo release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite system (48 channels, ~25 Hz sampling) from dyads of participants co-viewing naturalistic stimuli. Data were converted to BIDS-NIRS with signal arrays, wavelengths and optode positions left unchanged, and identifying metadata removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,7 +43,7 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "hemodynamic response"
+      "term": "hemodynamic responses"
     }
   ],
   "related_identifiers": [
@@ -78,8 +78,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "a6d7585e2a4541b879569d2e0784a3aca88127e9966e626fc8827ff76a8e80f4"
+  "source_hash": "33adfbeb1fc3bc816d315df95955269f4fd8f7598a0faa9b4af5df951ef6b22e"
 }
