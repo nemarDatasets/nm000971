@@ -1,10 +1,15 @@
-1.0.4 2026-12-15
+1.0.5	2026-12-20
+  - Corrected CHANGES 1.0.3 entry to describe sub-*/nirs/*_events.json accurately (documenting the two event codes "1": "H" and "2": "L", removing erroneous reference to an absent code/events_code_table.json).
+  - Quoted the exact Zenodo record title ("Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli") in README.md and HowToAcknowledge.
+  - Pinned SourceDatasets[0].Version to "1", renamed README to README.md with a File layout section, added official CC-BY-4.0 LICENSE file, and bumped Version to 1.0.5.
+
+1.0.4	2026-12-15
   - Fixed README Conversion/license text and updated CHANGES date for publication.
 
-1.0.3 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 184 entries are "not documented upstream") (enrich_events).
+1.0.3	2026-12-06
+  - sub-*/nirs/*_events.json: column descriptions and Levels for the two event codes ("1": "H", "2": "L").
 
-1.0.2 2026-12-02
+1.0.2	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.
   - Enrichment: README citation section.
@@ -12,8 +17,8 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-11-29
+1.0.1	2026-11-29
   - Removed default optodes.tsv/coordsystem.json (CapTrak was not stated by the source; positions stay in the SNIRF files); Manufacturer set to Artinis (Brite) as stated in the Zenodo record.
 
-1.0.0 2026-11-28
+1.0.0	2026-11-28
   - Initial BIDS-NIRS conversion from the upstream release (format conversion only; see README).

@@ -1,7 +1,7 @@
 {
   "Name": "Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -11,7 +11,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/24202317",
-      "DOI": "10.5281/zenodo.24202317"
+      "DOI": "10.5281/zenodo.24202317",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -19,12 +20,12 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "nemar-digestion-framework fNIRS intake (claude-fnirs-intake)",
-      "Description": "Format conversion to BIDS-NIRS; signal values unchanged; identifying metadata removed (see README)."
+      "Name": "nemar-digestion-framework fNIRS intake",
+      "Description": "Format conversion to BIDS-NIRS; signal values unchanged; identifying metadata removed (see README.md)."
     }
   ],
   "EthicsApprovals": [
     "The study involving human participants was reviewed and approved by the Research Ethics Committee of the School of Psychology at Trinity College Dublin (REAMs No. 5291; approval letter dated 19 January 2026). The study was conducted in accordance with applicable institutional and national ethical requirements. All participants provided written informed consent prior to participation."
   ],
-  "HowToAcknowledge": "Please cite Xusheng Fang, Shane O'Mara. \"Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing\". https://zenodo.org/records/24202317, and this NEMAR deposit."
+  "HowToAcknowledge": "Please cite Xusheng Fang, Shane O'Mara. \"Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli\" (Zenodo, https://doi.org/10.5281/zenodo.24202317), the associated preprint (https://doi.org/10.64898/2026.11.17.767060), and this NEMAR deposit."
 }

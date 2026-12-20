@@ -25,7 +25,7 @@ Ethics statement, verbatim from the Ethics Statement of Fang, Byrd, Ahmad, Trope
 
 ## Citation and contact
 
-Xusheng Fang, Shane O'Mara. "Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing". https://zenodo.org/records/24202317. This deposit is a signal-identical BIDS conversion of that release.
+Xusheng Fang, Shane O'Mara. "Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli". https://zenodo.org/records/24202317 (doi:10.5281/zenodo.24202317). This deposit is a signal-identical BIDS conversion of that release.
 
 ## Licence and ethics status (2026-12-01)
 
@@ -34,3 +34,12 @@ Xusheng Fang, Shane O'Mara. "Frontal Cortical Hemodynamic Responses and Inter-Br
 ## At a glance
 
 - 92 participant(s); 92 SNIRF recording(s); task(s): coviewing; device (sidecar): Artinis Brite; sampling 25.000057220458984 Hz (conversion is signal-identical; details in the dataset metadata).
+
+## File layout
+
+- `dataset_description.json`: BIDS dataset metadata, source citation, license, and ethics approval.
+- `README.md`: dataset overview, conversion notes, citation, and file layout.
+- `CHANGES`: release version history.
+- `LICENSE`: CC-BY-4.0 license text.
+- `participants.tsv` / `participants.json`: participant table (92 participants with dyad, group, device_serial, and order_code metadata).
+- `sub-*/sub-*_scans.tsv` and `sub-*/nirs/`: 92 continuous Artinis Brite SNIRF recordings (48 NIRS channels, ~25 Hz) with BIDS sidecars (`*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_events.json`).
