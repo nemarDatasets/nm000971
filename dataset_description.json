@@ -1,7 +1,7 @@
 {
-  "Name": "Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing",
+  "Name": "Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [

@@ -1,3 +1,6 @@
+1.0.6	2026-12-20
+  - Aligned dataset_description.json Name and README.md H1 verbatim to the exact Zenodo record title (10.5281/zenodo.24202317); bumped Version to 1.0.6.
+
 1.0.5	2026-12-20
   - Corrected CHANGES 1.0.3 entry to describe sub-*/nirs/*_events.json accurately (documenting the two event codes "1": "H" and "2": "L", removing erroneous reference to an absent code/events_code_table.json).
   - Quoted the exact Zenodo record title ("Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli") in README.md and HowToAcknowledge.

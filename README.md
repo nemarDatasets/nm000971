@@ -1,4 +1,4 @@
-# Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing
+# Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli
 
 Source: doi:10.5281/zenodo.24202317 (CC-BY-4.0). Authors as listed by the Zenodo record: Xusheng Fang, Shane O'Mara.
 Related publication: https://doi.org/10.64898/2026.11.17.767060
