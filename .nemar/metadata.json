@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of frontal cortical hemodynamic responses from 92 female participants in 46 dyads during shared, naturalistic co-viewing of differing stimuli. The data were recorded with an Artinis Brite device (48 channels, about 25 Hz) and support analyses of inter-brain synchrony. This is a signal-identical BIDS-NIRS conversion of the original Zenodo release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite system (48 channels, ~25 Hz sampling) from dyads of participants co-viewing naturalistic stimuli. Data were converted to BIDS-NIRS with signal arrays, wavelengths and optode positions left unchanged, and identifying metadata removed.",
+  "title": "Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of frontal hemodynamic responses from 92 female participants in 46 dyads during shared co-viewing of differing naturalistic stimuli. It supports analysis of inter-brain synchrony and frontal activation, and was recorded with an Artinis Brite device (48 channels, ~25 Hz). The data are a signal-identical BIDS-NIRS conversion of the Zenodo release.",
+  "methods_description": "Continuous fNIRS was recorded from dyads with an Artinis Brite system (48 channels, ~25 Hz sampling) during a co-viewing task. Data were converted to BIDS-NIRS with signal arrays unchanged and identifying metadata removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,10 +40,10 @@
       "term": "naturalistic stimuli"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "frontal cortex"
     },
     {
-      "term": "hemodynamic responses"
+      "term": "dyads"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "33adfbeb1fc3bc816d315df95955269f4fd8f7598a0faa9b4af5df951ef6b22e"
+  "source_hash": "83aabf8bb1da952267156ca1c10a782d5bd576ca774391ef43493aa70135092b"
 }
