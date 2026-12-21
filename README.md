@@ -29,7 +29,7 @@ Xusheng Fang, Shane O'Mara. "Frontal Hemodynamic Responses and Inter-Brain Synch
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. - Ethics approvals recorded in dataset_description.json: The study involving human participants was reviewed and approved by the Research Ethics Committee of the School of Psychology at Trinity College Dublin (REAMs No. 5291; approval letter dated 19 January 2026). The study was conducted in accordance with applicable institutional and national ethical requirements. All participants provided written informed consent prior to participation..
+- Licence recorded for this deposit: CC-BY-4.0. - Ethics approvals recorded in dataset_description.json: The study involving human participants was reviewed and approved by the Research Ethics Committee of the School of Psychology at Trinity College Dublin (REAMs No. 5291; approval letter dated 19 January 2026). The study was conducted in accordance with applicable institutional and national ethical requirements. All participants provided written informed consent prior to participation.
 
 ## At a glance
 

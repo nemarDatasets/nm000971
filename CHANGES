@@ -1,3 +1,6 @@
+1.0.7	2026-12-21
+  - Replaced internal framework identifier in dataset_description.json GeneratedBy[0].Name, fixed minor double-period punctuation typo in README.md, and bumped Version to 1.0.7.
+
 1.0.6	2026-12-20
   - Aligned dataset_description.json Name and README.md H1 verbatim to the exact Zenodo record title (10.5281/zenodo.24202317); bumped Version to 1.0.6.
 
