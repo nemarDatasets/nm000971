@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli",
-  "description": "This dataset contains frontal functional near-infrared spectroscopy (fNIRS) recordings from 92 female participants in 46 dyads who were exposed together to differing naturalistic stimuli during a co-viewing task. It supports analysis of frontal hemodynamic responses and inter-brain synchrony. Data were recorded with an Artinis Brite device and converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Continuous fNIRS recordings were acquired with an Artinis Brite system (48 channels, approximately 25 Hz sampling) during a dyadic co-viewing task. The BIDS-NIRS conversion leaves signal arrays, time vectors, wavelengths and optode positions unchanged, and removes identifying metadata.",
+  "description": "This dataset contains frontal functional near-infrared spectroscopy (fNIRS) recordings from 92 female participants in 46 dyads who were exposed together to differing naturalistic stimuli during a co-viewing task. It supports analysis of frontal hemodynamic responses and inter-brain synchrony. Data were recorded with an Artinis Brite device and converted to BIDS-NIRS format with signal values unchanged.",
+  "methods_description": "Continuous fNIRS recordings were acquired with an Artinis Brite system (48 channels, ~25 Hz sampling) from dyads during a co-viewing task. The source SNIRF files were converted to BIDS-NIRS with signals, time vectors, wavelengths and optode positions unchanged, and identifying metadata removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,7 @@
       "term": "naturalistic stimuli"
     },
     {
-      "term": "frontal cortex"
+      "term": "prefrontal cortex"
     },
     {
       "term": "hemodynamic response"
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "503e7735e41448e10e515d53d3f8a54187bf662216750c8f4b2d56889e90f249"
+  "source_hash": "164c7b91c16adcce12c6bbe032520f160960f18e6b897330e2fb4bbc5e26baf2"
 }
