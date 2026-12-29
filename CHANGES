@@ -1,4 +1,5 @@
 1.0.7	2026-12-21
+  - README: one sentence on file names (2026-12-28).
   - Replaced internal framework identifier in dataset_description.json GeneratedBy[0].Name, fixed minor double-period punctuation typo in README.md, and bumped Version to 1.0.7.
 
 1.0.6	2026-12-20

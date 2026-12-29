@@ -9,7 +9,7 @@ Subject, task and run labels are derived from the upstream file names; see parti
 ## What was changed
 - Signal arrays, time vectors, wavelengths and optode positions are copied unchanged from the source files.
 - SNIRF metaDataTags were reduced to subject ID, units, measurement date/time and device tags; measurement date and time are removed (written as 'unknown'; scans.tsv acq_time n/a). Removed tags: DPF, DeviceFW, DeviceID, DeviceManufacturer, ExportDate, ExportTime, RecordingApp, SampleRate.
-- Upstream file names, which in some releases contain personal names, are replaced by BIDS names.
+- Upstream file names are replaced by BIDS names.
 
 
 ## Optode positions
