@@ -19,7 +19,7 @@ S5_D3 755	NIRSCWAMPLITUDE	S5	D3	755.0	V	0.0	12.500028610229492	Near Infrared Spe
 S5_D3 842	NIRSCWAMPLITUDE	S5	D3	842.0	V	0.0	12.500028610229492	Near Infrared Spectroscopy (continuous wave)	25.000057220458984	good	n/a
 S4_D4 755	NIRSCWAMPLITUDE	S4	D4	755.0	V	0.0	12.500028610229492	Near Infrared Spectroscopy (continuous wave)	25.000057220458984	good	n/a
 S4_D4 842	NIRSCWAMPLITUDE	S4	D4	842.0	V	0.0	12.500028610229492	Near Infrared Spectroscopy (continuous wave)	25.000057220458984	good	n/a
-S6_D4 755	NIRSCWAMPLITUDE	S6	D4	755.0	V	0.0	12.500028610229492	Near Infrared Spectroscopy (continuous wave)	25.000057220458984	good	n/a
+S6_D4 755	NIRSCWAMPLITUDE	S6	D4	755.0	V	0.0	12.500028610229492	Near Infrared Spectroscopy (continuous wave)	25.000057220458984	bad	almost no light: below 0.1% of the typical channel intensity in most of the recording, no heartbeat
 S6_D4 842	NIRSCWAMPLITUDE	S6	D4	842.0	V	0.0	12.500028610229492	Near Infrared Spectroscopy (continuous wave)	25.000057220458984	good	n/a
 S4_D5 755	NIRSCWAMPLITUDE	S4	D5	755.0	V	0.0	12.500028610229492	Near Infrared Spectroscopy (continuous wave)	25.000057220458984	good	n/a
 S4_D5 842	NIRSCWAMPLITUDE	S4	D5	842.0	V	0.0	12.500028610229492	Near Infrared Spectroscopy (continuous wave)	25.000057220458984	good	n/a

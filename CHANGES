@@ -1,3 +1,8 @@
+1.0.8	2026-12-30
+  - README: corrected the statement on dates. The visible date fields read 'unknown', but the recording day and a time of day are still in the SNIRF files. No recording changed.
+  - 8 channels in 4 recordings without a usable signal marked bad; README names them and 3 weak ones.
+  - Name: kept the title of the source and added what the data are.
+
 1.0.7	2026-12-21
   - README: one sentence on file names (2026-12-28).
   - Replaced internal framework identifier in dataset_description.json GeneratedBy[0].Name, fixed minor double-period punctuation typo in README.md, and bumped Version to 1.0.7.

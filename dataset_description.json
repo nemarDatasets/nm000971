@@ -1,7 +1,7 @@
 {
-  "Name": "Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli",
+  "Name": "Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli: fNIRS of 46 pairs (audio, comic and horror stimuli)",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [

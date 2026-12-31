@@ -11,8 +11,8 @@ S4_D2 763	NIRSCWAMPLITUDE	S4	D2	763.0	V	0.0	12.500029563903809	Near Infrared Spe
 S4_D2 844	NIRSCWAMPLITUDE	S4	D2	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
 S2_D3 763	NIRSCWAMPLITUDE	S2	D3	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
 S2_D3 844	NIRSCWAMPLITUDE	S2	D3	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
-S3_D3 763	NIRSCWAMPLITUDE	S3	D3	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
-S3_D3 844	NIRSCWAMPLITUDE	S3	D3	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
+S3_D3 763	NIRSCWAMPLITUDE	S3	D3	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	bad	signal at the upper limit of the device in most of the recording
+S3_D3 844	NIRSCWAMPLITUDE	S3	D3	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	bad	signal at the upper limit of the device in most of the recording
 S4_D3 763	NIRSCWAMPLITUDE	S4	D3	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
 S4_D3 844	NIRSCWAMPLITUDE	S4	D3	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
 S5_D3 763	NIRSCWAMPLITUDE	S5	D3	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a

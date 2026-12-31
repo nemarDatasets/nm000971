@@ -29,10 +29,10 @@ S6_D5 763	NIRSCWAMPLITUDE	S6	D5	763.0	V	0.0	12.500029563903809	Near Infrared Spe
 S6_D5 844	NIRSCWAMPLITUDE	S6	D5	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
 S7_D5 763	NIRSCWAMPLITUDE	S7	D5	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
 S7_D5 844	NIRSCWAMPLITUDE	S7	D5	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
-S6_D6 763	NIRSCWAMPLITUDE	S6	D6	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
-S6_D6 844	NIRSCWAMPLITUDE	S6	D6	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
-S8_D6 763	NIRSCWAMPLITUDE	S8	D6	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
-S8_D6 844	NIRSCWAMPLITUDE	S8	D6	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
+S6_D6 763	NIRSCWAMPLITUDE	S6	D6	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	bad	signal constant in most of the recording
+S6_D6 844	NIRSCWAMPLITUDE	S6	D6	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	bad	signal constant in most of the recording
+S8_D6 763	NIRSCWAMPLITUDE	S8	D6	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	bad	signal constant in most of the recording
+S8_D6 844	NIRSCWAMPLITUDE	S8	D6	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S6_D7 763	NIRSCWAMPLITUDE	S6	D7	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
 S6_D7 844	NIRSCWAMPLITUDE	S6	D7	844.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
 S7_D7 763	NIRSCWAMPLITUDE	S7	D7	763.0	V	0.0	12.500029563903809	Near Infrared Spectroscopy (continuous wave)	25.000059127807617	good	n/a
