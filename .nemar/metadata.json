@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli: fNIRS of 46 pairs (audio, comic and horror stimuli)",
-  "description": "This dataset contains dual-person functional near-infrared spectroscopy (fNIRS) recordings from 46 dyads (92 female participants) who were exposed together to differing naturalistic stimuli (audio, comic and horror). It supports analysis of frontal hemodynamic responses and inter-brain synchrony during shared exposure. The data are a signal-identical BIDS-NIRS conversion of the Zenodo release, recorded with an Artinis Brite device.",
-  "methods_description": "Continuous fNIRS recordings were acquired with an Artinis Brite device (48 channels, about 25 Hz sampling) from pairs of participants in a co-viewing task. Data are stored in SNIRF format with BIDS sidecars, and channels with poor quality are flagged as bad in the channels files.",
+  "description": "This dataset contains dual-brain functional near-infrared spectroscopy (fNIRS) recordings from 46 dyads (92 female participants) who were exposed together to differing naturalistic stimuli (audio, comic and horror). It supports analysis of frontal hemodynamic responses and inter-brain synchrony during shared exposure. The data are a signal-identical BIDS-NIRS conversion of the Zenodo release, recorded with an Artinis Brite device.",
+  "methods_description": "Continuous fNIRS recordings were acquired with an Artinis Brite system (48 channels, ~25 Hz sampling) from pairs of participants during a co-viewing task. Data are stored as SNIRF files with BIDS sidecars, and channels with poor quality are marked as bad in the channels files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f3f846c13c8970d7c8f5ccbff6753b22bb624ef0bd1deb606925e5d3788a89d0"
+  "source_hash": "b2c18fb183205a7b685584d49cdd574f206dee98f4a49efec25f8dae21380c36"
 }
