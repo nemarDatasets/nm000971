@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000971-blue)](https://doi.org/10.82901/nemar.nm000971)
+
 # Frontal Hemodynamic Responses and Inter-Brain Synchrony During Shared Exposure to Differing Naturalistic Stimuli: fNIRS of 46 pairs (audio, comic and horror stimuli)
 
 Source: doi:10.5281/zenodo.24202317 (CC-BY-4.0). Authors as listed by the Zenodo record: Xusheng Fang, Shane O'Mara.
